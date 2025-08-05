@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Validator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="Home.html">
+     <link rel="stylesheet" href="About.html">
+    <link rel="stylesheet" href="Contact-us.html">
+</head>
+<body>
+    <header>
+        <nav>
+            <Div class="logo">
+                <img src="img/email.svg" alt="aabb">
+                <span> Check - Validate</span>
+            </Div>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                 <li><a href="About.html">About</a></li>
+                 <li><a href="Contact-us.html">Contact-Us</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <div class="container">
+        <H1>Enter your Email to Validate it </H1>
+        <form action="/submit" method="post">
+    <!-- Text input for username -->
+    <label for="username">Email:</label>
+    <br>
+    <input placeholder="Enter your Email to Validate it !! " id="username" name="username" required>
+    <br><br>
+
+    
+    <!-- Submit button -->
+    <input id="submitBtn" class="btn" type = "submit" value="Submit">
+    </form>
+    </div>
+    <div class="container">
+        <H2>Your Results</H2>
+        <div id = "resultCont">
+            Your Result will show here :
+            <br>
+            <img width="50px" src="img/loading.svg" alt="Loading..." id="loader" >
+
+        </div>
+    </div>
+
+    </main>
+    <footer>
+        CopyRight || pal028696@gmail.com || All Right Reserved.
+
+    </footer>
+
+
+
+
+
+
+
+
+
+    <script src="js/script.js"></script>
+    
+    
+</body>
+</html>

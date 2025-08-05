@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Email Validator</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+      transition: background 0.5s ease, color 0.5s ease;
+    }
+
+    .container {
+      max-width: 800px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      transition: background 0.5s ease;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    a.home-link {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 25px;
+      background: #fff;
+      color: #0072ff;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+    a.home-link:hover {
+      background: #e6e6e6;
+      transform: scale(1.05);
+    }
+
+    /* Light Mode */
+    body.light {
+      background: linear-gradient(135deg, #ffffff, #dcdcdc);
+      color: #000;
+    }
+
+    .light .container {
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .light a.home-link {
+      background: #0072ff;
+      color: #fff;
+    }
+
+    .light a.home-link:hover {
+      background: #005edb;
+    }
+
+    /* Dark Mode */
+    body.dark {
+      background: linear-gradient(135deg, #001f3f, #003366);
+      color: #fff;
+    }
+
+    .dark .container {
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    .dark a.home-link {
+      background: #fff;
+      color: #003366;
+    }
+
+    .dark a.home-link:hover {
+      background: #e0e0e0;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+      }
+      p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body class="light">
+  <div class="container">
+    <h1>About Email Validator</h1>
+    <p>Our Email Validator is a simple and efficient tool designed to check the validity of email addresses in real-time.</p>
+    <p>We use modern validation techniques to ensure that your emails are properly formatted and follow industry standards.</p>
+    <p>Whether you're managing a newsletter, signup form, or email database, our tool helps you reduce bounce rates and improve deliverability.</p>
+    <a class="home-link" href="index.html">← Back to Home</a>
+  </div>
+  <script>
+    function toggleMode() {
+      const body = document.body;
+      const button = document.querySelector('.mode-toggle');
+
+      if (body.classList.contains('light')) {
+        body.classList.replace('light', 'dark');
+        button.textContent = 'Light Mode';
+      } else {
+        body.classList.replace('dark', 'light');
+        button.textContent = 'Dark Mode';
+      }
+    }
+  </script>
+</body>
+</html>
